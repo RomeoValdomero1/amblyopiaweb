@@ -1,0 +1,168 @@
+{
+  "_leer": "Manifiesto de imágenes: único lugar donde se define de dónde sale cada una y su proporción. Para cambiar una, poné el original en la ruta de 'origen' (acepta * y saltea los que dicen 'presentación') y corré  python3 herramientas/imagenes.py [nombre]. El HTML no se toca: siempre usa imagenes/web/<nombre>-<ancho>.webp",
+  "proporcion_captura": [
+    16,
+    9
+  ],
+  "anchos_captura": [
+    640,
+    960,
+    1440
+  ],
+  "raices": {
+    "P": "../amblyopia-app/pantallas",
+    "O": "imagenes/originales"
+  },
+  "capturas": {
+    "captura-menu": {
+      "origen": "P/menus/07 *.jpg"
+    },
+    "captura-agudeza": {
+      "origen": "P/menus/06 *.jpg",
+      "marco": [
+        0.14,
+        0.185,
+        0.86,
+        0.905
+      ]
+    },
+    "captura-calibrar": {
+      "origen": "P/menus/05 *.jpg",
+      "marco": [
+        0.18,
+        0.195,
+        0.82,
+        0.835
+      ]
+    },
+    "captura-modalidades": {
+      "origen": "P/menus/08 *.jpg"
+    },
+    "captura-rutinas": {
+      "origen": "P/menus/09 *.jpg"
+    },
+    "captura-rutina": {
+      "origen": "P/menus/10 *.jpg"
+    },
+    "ejercicio-icebergs": {
+      "origen": "P/juegos/01 *.jpg"
+    },
+    "ejercicio-burbujas": {
+      "origen": "P/juegos/02 *.jpg"
+    },
+    "ejercicio-carrusel": {
+      "origen": "P/juegos/03 *.jpg"
+    },
+    "ejercicio-memoria": {
+      "origen": "P/juegos/04 *.jpg"
+    },
+    "ejercicio-tarros": {
+      "origen": "P/juegos/05 *.jpg"
+    },
+    "ejercicio-pajaros": {
+      "origen": "P/juegos/06 *.jpg"
+    },
+    "ejercicio-pong": {
+      "origen": "P/juegos/07 *.jpg"
+    },
+    "ejercicio-fabrica": {
+      "origen": "P/juegos/08 *.jpg"
+    },
+    "ejercicio-meteoritos": {
+      "origen": "P/juegos/09 *.jpg"
+    },
+    "ejercicio-ovejas": {
+      "origen": "P/juegos/10 *.jpg"
+    },
+    "ejercicio-laberinto": {
+      "origen": "P/juegos/11 *.jpg"
+    },
+    "ejercicio-luciernagas": {
+      "origen": "P/juegos/12 *.jpg"
+    },
+    "ejercicio-intruso": {
+      "origen": "P/juegos/13 *.jpg"
+    },
+    "ejercicio-vasos": {
+      "origen": "P/juegos/14 *.jpg"
+    },
+    "ejercicio-tren": {
+      "origen": "P/juegos/15 *.jpg"
+    },
+    "captura-mundo": {
+      "origen": "O/mundo-plaza.webp"
+    }
+  },
+  "recortes": {
+    "ojito-heroe": {
+      "origen": "O/ojito-parche.webp",
+      "anchos": [
+        560,
+        840
+      ],
+      "marco": [
+        0.07,
+        0.055,
+        0.81,
+        0.945
+      ],
+      "mirada": {
+        "iris": [
+          0.4258474576271186,
+          0.3559322033898305,
+          0.13559322033898305,
+          0.14491525423728813
+        ]
+      }
+    },
+    "ojito-cierre": {
+      "origen": "O/ojito-pulgar.webp",
+      "anchos": [
+        400,
+        800
+      ]
+    },
+    "ojito-corta": {
+      "origen": "O/ojito-corta.webp",
+      "anchos": [
+        480,
+        900
+      ]
+    },
+    "ojito-larga": {
+      "origen": "O/ojito-larga.webp",
+      "anchos": [
+        480,
+        900
+      ]
+    },
+    "ojito-mantenimiento": {
+      "origen": "O/ojito-mantenimiento.webp",
+      "anchos": [
+        480,
+        900
+      ]
+    },
+    "ojito-mundo": {
+      "origen": "O/ojito-mundo.webp",
+      "anchos": [
+        480,
+        900
+      ]
+    },
+    "ojito-medico": {
+      "origen": "O/ojito-medico.webp",
+      "anchos": [
+        400,
+        800
+      ]
+    }
+  },
+  "iris": {
+    "origen": "O/iris.webp",
+    "anchos": [
+      700,
+      1200
+    ]
+  }
+}
