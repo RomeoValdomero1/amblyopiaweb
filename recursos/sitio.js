@@ -27,12 +27,6 @@
   const flota = $('.flotante'), tapan = new Set();
   ver([$('#hero'), $('#cta')], e => { if (e.isIntersecting) tapan.add(e.target); else tapan.delete(e.target); flota.classList.toggle('oculto', tapan.size > 0); }, { threshold: .12 });
 
-  // Riel de ejercicios
-  const riel = $('.riel'), botones = $$('[data-riel]'), fichas = $$('li', riel);
-  botones[0].parentElement.hidden = false;
-  botones.forEach(b => b.addEventListener('click', () => riel.scrollBy({ left: b.dataset.riel * (fichas[1].offsetLeft - fichas[0].offsetLeft), behavior: quieto.matches ? 'auto' : 'smooth' })));
-  ver([fichas[0], fichas.at(-1)], e => { botones[e.target === fichas[0] ? 0 : 1].disabled = e.isIntersecting; }, { root: riel, threshold: .95 });
-
   // Los ojos siguen al cursor
   if (quieto.matches || !matchMedia('(pointer: fine)').matches) return;
   const ojito = $('.ojito'), ojo = document.createElement('span'); ojo.className = 'ojo';
