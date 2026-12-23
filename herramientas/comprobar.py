@@ -43,7 +43,7 @@ hay = set(w for t in nuevo.textos + [a for a in nuevo.alts if a] for w in palabr
 # Cambios de redacción hechos a propósito: palabra vieja -> cómo quedó
 CAMBIOS = {
     'rehabilita': 'rehabilitá (voseo, como el resto)', 'clinico': None, 'neuropladticidad': 'neuroplasticidad (errata)', 'min': 'minutos', 'm': None,
-    'meta': 'metaanálisis', 'analisis': 'metaanálisis', 'posicionate': None, '6sem': '6 sem', 'ej': 'por ejemplo', 'dia': None, 'vs': 'comparado con', 'c': 'inicial del avatar', 'l': 'inicial del avatar',
+    'meta': 'metaanálisis', 'analisis': 'metaanálisis', 'posicionate': None, '6sem': None, 'ej': 'por ejemplo', 'dia': None, 'vs': 'comparado con', 'c': 'inicial del avatar', 'l': 'inicial del avatar',
     'faq': None, '+15': 'más de 15', '1–5': None, '150': None, '15': None, 'x': None, '4': None, 'binocular': None, 'ejercicios/dia': 'ejercicios por día', 'semanal': None, 'enfoque': None, 'cientifica': None, 'clinicos': 'ver abajo', '×': None, '+': 'signo de abrir de las preguntas',
 }
 faltan = []
